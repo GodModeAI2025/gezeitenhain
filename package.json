@@ -1,0 +1,26 @@
+{
+  "name": "gezeitenhain",
+  "version": "1.0.0",
+  "description": "Ein Götterspiel zwischen Ebbe und Flut",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/rules.js && node tests/browser.js",
+    "build": "node build.js",
+    "package": "node build.js && zip -q -j Gezeitenhain.zip index.html ANLEITUNG.md LICENSES.md",
+    "scenes": "node tests/scenes.js",
+    "webkit": "node tests/browser.js apple"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.61.1",
+    "prettier": "3.7.4",
+    "three": "0.180.0"
+  },
+  "private": true
+}

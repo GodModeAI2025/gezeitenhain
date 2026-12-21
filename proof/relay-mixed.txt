@@ -1,0 +1,27 @@
+Duell chromium Standard
+Gast webkit TURN erzwungen
+Zustand Kandidat relay udp IP
+Zustand ICE checking
+Zustand Kandidat relay udp IP
+Zustand ICE connected
+Zustand ICE checking
+Zustand ICE connected
+Kopplung Abendbund verbunden. TURN aktiv. Beide können fortsetzen. Abendbund
+Kandidatenpaar relay / relay / relay
+Kandidatenpaar relay / relay / relay
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 7 Spielzeit 2
+Zustand Kandidat relay udp IP
+Zustand ICE checking
+Zustand Kandidat relay udp IP
+Zustand ICE checking
+Zustand ICE connected
+Zustand ICE connected
+Kopplung Abendbund verbunden. TURN aktiv. Beide können fortsetzen. Abendbund
+Kandidatenpaar relay / relay / relay
+Kandidatenpaar relay / relay / relay
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 8 Spielzeit 2
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 12 Spielzeit 4
+TURN-Zugangsdaten fehlen in Codes, Spielständen und Webspeicher.
+Abbruch und Wiederbeitritt bestanden
+Lokaler TURN-Prozess beendet.
+Keine Seitenfehler und keine HTTP-Abrufe.

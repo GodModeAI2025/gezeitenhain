@@ -1,0 +1,25 @@
+Duell chromium Direkte ICE-Kandidaten im Testprofil
+Gast chromium Direkter Weg
+Zustand Kandidat host udp IP
+Zustand ICE checking
+Zustand Kandidat host udp IP
+Zustand ICE checking
+Zustand ICE connected
+Zustand ICE connected
+Kopplung Abendbund verbunden. Beide können fortsetzen. Abendbund
+Kandidatenpaar host / host / all
+Kandidatenpaar host / host / all
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 7 Spielzeit 2
+Zustand Kandidat host udp IP
+Zustand ICE checking
+Zustand Kandidat host udp IP
+Zustand ICE checking
+Zustand ICE connected
+Zustand ICE connected
+Kopplung Abendbund verbunden. Beide können fortsetzen. Abendbund
+Kandidatenpaar host / host / all
+Kandidatenpaar host / host / all
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 8 Spielzeit 2
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 12 Spielzeit 4
+Abbruch und Wiederbeitritt bestanden
+Keine Seitenfehler und keine HTTP-Abrufe.

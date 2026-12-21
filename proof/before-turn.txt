@@ -1,0 +1,54 @@
+
+> gezeitenhain@1.0.0 test
+> node tests/rules.js && node tests/browser.js
+
+512 Weltcodes, unterschiedliche Höhenkarten 512 Klimate 4
+Wasser, Pfade, 15 Werkzeuge, Gegenmittel, Kraft, Validierung und Duell ohne KI bestanden
+TAU Sieg 72 s, Bevölkerung 14 Häuser 8 KI-Sieg bei Passivität 120 s
+TAU Sieg 72 s, Bevölkerung 14 Häuser 8 KI-Sieg bei Passivität 120 s
+SALZ Sieg 72 s, Bevölkerung 14 Häuser 8 KI-Sieg bei Passivität 120 s
+FROST Sieg 126 s, Bevölkerung 16 Häuser 8 KI-Sieg bei Passivität 126 s
+GLUT Sieg 242 s, Bevölkerung 16 Häuser 8 KI-Sieg bei Passivität 110 s
+Offline WebGL und Maustreffer vor und nach Drehung und Zoom bestanden
+AudioContext, Stumm, Download, ungültiger Import, Page.crash, Wiederherstellung und Dateiimport bestanden
+Echte Eingaben bis Sieg und Niederlage bestanden
+Canvas-Ersatz, Touch 320 und 512 × 320, Weltcode und Tastatur bestanden
+Lava, Kraft, Quelle, geschützter Neuanfang und Kamerafahrt bestanden
+Duell chromium Standard
+Zustand Kandidat host udp mDNS
+Zustand Kandidat srflx udp direkt
+Zustand ICE checking
+Zustand Kandidat host udp mDNS
+Zustand ICE checking
+Zustand Kandidat srflx udp direkt
+Zustand ICE connected
+Zustand ICE connected
+Kopplung Abendbund verbunden. Beide können fortsetzen. Abendbund
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 7 Spielzeit 2
+Zustand Kandidat host udp mDNS
+Zustand Kandidat srflx udp direkt
+Zustand ICE checking
+Zustand Kandidat host udp mDNS
+Zustand Kandidat srflx udp direkt
+Zustand ICE checking
+Zustand ICE connected
+Zustand ICE connected
+Kopplung Abendbund verbunden. Beide können fortsetzen. Abendbund
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 8 Spielzeit 2
+Zwei unabhängige Browserprozesse. Identische WebRTC-Zustände 12 Spielzeit 4
+Abbruch und Wiederbeitritt bestanden
+Keine Seitenfehler und keine HTTP-Abrufe.
+
+> gezeitenhain@1.0.0 webkit
+> node tests/browser.js apple
+
+WebKit offline, Touch, Sichern und Wiederöffnen bestanden
+Keine Seitenfehler und keine HTTP-Abrufe.
+
+> gezeitenhain@1.0.0 scenes
+> node tests/scenes.js
+
+start [ true, 1440 ]
+mobile [ true, 320 ]
+wide [ true, 512 ]
+tablet [ true, 820 ]
